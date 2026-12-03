@@ -2,6 +2,40 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.23.1",
+      "date": "2026-12-03",
+      "title": "Ready for the Road",
+      "changes": [
+        "Version 0.23.1 still plays with 0.23.0 in multiplayer, but we recommend that both players update.",
+        "Joining a game with another version now tells you which version the host plays, and Steam lobbies check the version before you connect.",
+        "A small connection chip in the HUD shows your ping and warns when the connection is unstable or a player is reconnecting.",
+        "Bags and the vault have a search field and quick filters (weapons, armour, jewellery, set items, upgrades and more).",
+        "Item tooltips, skill texts and the F1 help explain game words such as bleed, poison and reactions.",
+        "The results screen can save your run as a picture, and the loading card shows the dungeon's affixes or a tip.",
+        "New tips for affixes, element reactions, bag search and the vault.",
+        "Every run writes a small log file, and Report a Problem now includes frame rate and stutter data.",
+        "A notice tells you when your save was loaded from a backup.",
+        "New sounds for the anvil, gems, the vault, fishing and open portals.",
+        "Dungeons have more atmosphere (mist, embers, leaves, sparkles), and foes breathe, wind up and flinch when hit.",
+        "Every window, tab and category can now be reached with the gamepad's D-pad."
+      ],
+      "title_de": "Bereit für die Reise",
+      "changes_de": [
+        "Version 0.23.1 spielt im Multiplayer weiter mit 0.23.0, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Beim Beitritt mit einer anderen Version siehst du jetzt, welche Version der Host spielt, und Steam-Lobbys prüfen die Version schon vor dem Verbinden.",
+        "Ein kleiner Verbindungs-Chip im HUD zeigt deinen Ping und warnt, wenn die Verbindung wackelt oder ein Spieler neu verbindet.",
+        "Taschen und Tresor haben ein Suchfeld und Schnellfilter (Waffen, Rüstung, Schmuck, Set-Items, Verbesserungen und mehr).",
+        "Item-Tooltips, Fähigkeitstexte und die F1-Hilfe erklären Spielbegriffe wie Bluten, Gift und Reaktionen.",
+        "Der Ergebnisbildschirm speichert deinen Lauf als Bild, und die Ladekarte zeigt die Affixe des Dungeons oder einen Tipp.",
+        "Neue Hinweise zu Affixen, Element-Reaktionen, Taschensuche und Tresor.",
+        "Jeder Lauf schreibt eine kleine Logdatei, und „Fehler melden“ enthält jetzt Bildrate und Ruckler.",
+        "Ein Hinweis sagt dir, wenn dein Spielstand aus einer Sicherung geladen wurde.",
+        "Neue Klänge für Amboss, Edelsteine, Tresor, Angeln und offene Portale.",
+        "Dungeons haben mehr Atmosphäre (Nebel, Glut, Blätter, Glitzern), und Gegner atmen, holen aus und zucken bei Treffern.",
+        "Jedes Fenster, jeder Reiter und jede Kategorie ist jetzt mit dem Steuerkreuz des Gamepads erreichbar."
+      ]
+    },
+    {
       "version": "0.23.0",
       "date": "2026-11-14",
       "title": "Lantern Cross Awakens",
