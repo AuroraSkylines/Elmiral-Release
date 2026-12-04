@@ -2,6 +2,40 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.23.2",
+      "date": "2026-12-04",
+      "title": "Hidden Halls",
+      "changes": [
+        "Version 0.23.2 still plays with 0.23.0 and 0.23.1 in multiplayer, but we recommend that both players update.",
+        "Run mutators: in the dungeon portal the party leader can pick up to two extra rules (Darkness, No Potions, Iron Foes and more) for more XP, gold and loot.",
+        "Hidden rooms: some dungeons of every world hide a chamber behind a wall. Pull a lever or light three braziers to open it and find a rich chest and a lore stone.",
+        "Every legendary and mythic item tells where it comes from, and the journal has a new Finds page for legendary gear and hidden lore.",
+        "A challenge of the week with its own rules and rewards, and new titles to earn.",
+        "The ready check shows the roles of each hero and what the party is missing.",
+        "Townsfolk now talk about what you did after each story chapter.",
+        "Some foes carry the touch of their world: tinted, with a small extra effect on hit.",
+        "Bosses fall in slow motion, heavy hits kick the camera and legendary loot bursts in sparks. Reduce motion in the settings turns it all off.",
+        "The skills window shows the reach of your skills and dash to scale (R or Y).",
+        "Tooltips show which set bonuses an item switches on or off, and the gem window shows your new totals for each gem.",
+        "Fixed an error when a foe's cone warning started very small."
+      ],
+      "title_de": "Verborgene Hallen",
+      "changes_de": [
+        "Version 0.23.2 spielt im Multiplayer weiter mit 0.23.0 und 0.23.1, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Mutatoren: Im Dungeon-Portal kann der Gruppenanführer bis zu zwei Zusatzregeln wählen (Finsternis, Keine Tränke, Eiserne Feinde und mehr) für mehr EP, Gold und Beute.",
+        "Verborgene Räume: Manche Dungeons jeder Welt verstecken eine Kammer hinter einer Wand. Zieh einen Hebel oder entzünde drei Feuerschalen, um sie zu öffnen, und finde eine reiche Truhe und einen Geschichtsstein.",
+        "Jeder legendäre und mythische Gegenstand erzählt, woher er stammt, und das Tagebuch hat eine neue Seite „Funde“ für legendäre Ausrüstung und verborgene Geschichten.",
+        "Eine Herausforderung der Woche mit eigenen Regeln und Belohnungen, dazu neue Titel.",
+        "Der Ready Check zeigt die Rollen jedes Helden und was der Gruppe fehlt.",
+        "Die Stadtleute sprechen jetzt nach jedem Story-Kapitel über deine Taten.",
+        "Manche Feinde tragen die Berührung ihrer Welt: eingefärbt und mit einem kleinen Zusatzeffekt beim Treffer.",
+        "Bosse fallen in Zeitlupe, schwere Treffer stoßen die Kamera an und legendäre Beute sprüht Funken. „Weniger Bewegung“ in den Einstellungen schaltet alles ab.",
+        "Das Skillfenster zeigt die Reichweite deiner Fähigkeiten und deines Ausweichens maßstabsgetreu (R oder Y).",
+        "Tooltips zeigen, welche Set-Boni ein Gegenstand ein- oder ausschaltet, und das Edelsteinfenster zeigt deine neuen Werte für jeden Edelstein.",
+        "Fehler behoben, wenn die Kegel-Warnung eines Feindes sehr klein begann."
+      ]
+    },
+    {
       "version": "0.23.1",
       "date": "2026-12-03",
       "title": "Ready for the Road",
