@@ -2,6 +2,26 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.23.3",
+      "date": "2026-12-06",
+      "title": "Smooth Casting",
+      "changes": [
+        "Version 0.23.3 still plays with 0.23.0 to 0.23.2 in multiplayer, but we recommend that both players update.",
+        "Fixed short freezes when using skills: glowing effects like Nova, heals, explosions and hit flashes no longer rebuild their graphics every time.",
+        "Effects are now prepared while a level loads, so the first cast in a dungeon is smooth too.",
+        "Window sizes up to 3840 × 2160 (4K); the list only shows sizes that fit your monitor.",
+        "In fullscreen the settings show your monitor's resolution: fullscreen always renders at full resolution, 4K included."
+      ],
+      "title_de": "Flüssiges Zaubern",
+      "changes_de": [
+        "Version 0.23.3 spielt im Multiplayer weiter mit 0.23.0 bis 0.23.2, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Kurze Standbilder beim Einsatz von Fähigkeiten behoben: Leuchtende Effekte wie Nova, Heilungen, Explosionen und Treffer-Blitze bauen ihre Grafik nicht mehr jedes Mal neu.",
+        "Effekte werden jetzt schon beim Laden eines Levels vorbereitet, damit auch der erste Zauber im Dungeon flüssig läuft.",
+        "Fenstergrößen bis 3840 × 2160 (4K); die Liste zeigt nur Größen, die auf deinen Monitor passen.",
+        "Im Vollbild zeigen die Einstellungen die Auflösung deines Monitors: Vollbild läuft immer in voller Auflösung, auch in 4K."
+      ]
+    },
+    {
       "version": "0.23.2",
       "date": "2026-12-04",
       "title": "Hidden Halls",
