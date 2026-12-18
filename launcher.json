@@ -1,7 +1,7 @@
 {
   "format": 1,
   "game": {
-    "version": "0.23.4",
+    "version": "0.23.5",
     "files": [
       {
         "path": "Elmiral.exe",
@@ -13,11 +13,11 @@
       },
       {
         "path": "Elmiral.pck",
-        "size": 40768648,
-        "sha256": "349941ec73f9db5e1440bec6b172f4db4215eb80fb0de79a18f6acb96390f258",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/game/0.23.4/Elmiral.pck.gz",
-        "packed_size": 34834792,
-        "packed_sha256": "047662cbc4669d848f35b24377eaec3b1f0c66284d91a9ad0cbfe0d0c8d5cfca"
+        "size": 40770816,
+        "sha256": "a7dabd9262031c7c069c9606c0b881ac559a26a36b94354732388d6669c74c6a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/game/0.23.5/Elmiral.pck.gz",
+        "packed_size": 34834862,
+        "packed_sha256": "28bf43776d39f32cc3586d16f33872962c0991d31731b378b6fb217222efc4c0"
       },
       {
         "path": "libgodotsteam.windows.template_release.x86_64.dll",
