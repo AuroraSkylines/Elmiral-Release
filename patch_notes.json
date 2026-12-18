@@ -2,6 +2,28 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.23.4",
+      "date": "2026-12-18",
+      "title": "Steady Steps",
+      "changes": [
+        "Version 0.23.4 still plays with 0.23.0 to 0.23.3 in multiplayer, but we recommend that both players update.",
+        "Characters, monsters, townsfolk, pets and their names no longer wobble while walking on screens faster than 60 Hz: they now move smoothly in every frame.",
+        "Your own hero no longer shakes against the camera while walking.",
+        "Multiplayer: other players, monsters and summons now move evenly instead of rushing and slowing down between network updates.",
+        "Lantern Cross: the bunting no longer runs through the fountain lantern, and the lantern keeps its warm orange glass by day.",
+        "Lantern Cross: finer flagstones on the plazas, and the house rows north of the market no longer touch each other."
+      ],
+      "title_de": "Ruhige Schritte",
+      "changes_de": [
+        "Version 0.23.4 spielt im Multiplayer weiter mit 0.23.0 bis 0.23.3, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Figuren, Monster, Stadtleute, Begleiter und ihre Namen wackeln beim Laufen auf Bildschirmen über 60 Hz nicht mehr: Sie bewegen sich jetzt in jedem Bild flüssig.",
+        "Dein eigener Held zittert beim Laufen nicht mehr gegen die Kamera.",
+        "Multiplayer: Mitspieler, Monster und Beschwörungen bewegen sich jetzt gleichmäßig, statt zwischen den Netz-Updates zu hetzen und abzubremsen.",
+        "Lantern Cross: Die Wimpelkette läuft nicht mehr durch die Brunnenlaterne, und die Laterne behält tagsüber ihr warmes oranges Glas.",
+        "Lantern Cross: feinere Pflastersteine auf den Plätzen, und die Häuserreihen nördlich des Markts stoßen nicht mehr aneinander."
+      ]
+    },
+    {
       "version": "0.23.3",
       "date": "2026-12-06",
       "title": "Smooth Casting",
