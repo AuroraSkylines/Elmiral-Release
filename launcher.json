@@ -47,15 +47,15 @@
   },
   "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/patch_notes.json",
   "launcher": {
-    "version": "2.0.4",
+    "version": "2.0.5",
     "files": [
       {
         "path": "ElmiralLauncher.exe",
-        "size": 106278488,
-        "sha256": "2d99b96c176e2a50667bb28b23efa5efd7a45f70fea528ba89af3703a1ebfd4c",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/launcher/2.0.4/ElmiralLauncher.exe.gz",
-        "packed_size": 38502007,
-        "packed_sha256": "237e97f2f792b1522d7cbbc74239b4520ee9bd85a02c192f68714d2d188d731e"
+        "size": 106278872,
+        "sha256": "0eeb26f4e135876e5b5817993359de50e9f519a9dca55460368e752cf795d21a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Release/main/launcher/2.0.5/ElmiralLauncher.exe.gz",
+        "packed_size": 38502144,
+        "packed_sha256": "127bf4bbf4fe7e2df1f3d1fd6a3e77d0d3dc3a25b8ab84b864ed48823cf8f62f"
       }
     ]
   }
