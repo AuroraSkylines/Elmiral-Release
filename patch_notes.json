@@ -2,6 +2,20 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.23.5",
+      "date": "2026-12-18",
+      "title": "Clear Skies",
+      "changes": [
+        "Version 0.23.5 still plays with 0.23.0 to 0.23.4 in multiplayer, but we recommend that both players update.",
+        "Lantern Cross: the strange cloud banks that drifted across the screen on foggy days are gone, and the faint haze over the town is off. Rain, snow and storms stay."
+      ],
+      "title_de": "Klarer Himmel",
+      "changes_de": [
+        "Version 0.23.5 spielt im Multiplayer weiter mit 0.23.0 bis 0.23.4, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Lantern Cross: Die seltsamen Wolkenbänke, die an Nebeltagen über den Bildschirm zogen, sind weg, und der leichte Dunst über der Stadt ist aus. Regen, Schnee und Gewitter bleiben."
+      ]
+    },
+    {
       "version": "0.23.4",
       "date": "2026-12-18",
       "title": "Steady Steps",
