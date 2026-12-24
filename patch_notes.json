@@ -2,6 +2,34 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.24.0",
+      "date": "2026-12-24",
+      "title": "Stars and Festivals",
+      "changes": [
+        "Multiplayer needs version 0.24.0 on both computers: it no longer plays with 0.23.x. Please update both players.",
+        "Boss intros: when a hero meets a boss for the first time, the camera shows it with its name and title. Later meetings only show a short name card. In a party everyone sees it, it can be skipped, and the settings can switch it off.",
+        "Star Forge: Borin salvages old gear into Star Dust and makes set pieces and Legendaries of your choice from it. Mythics still only drop.",
+        "Five new class sets with four pieces each: Warbringer, Nightdancer, Skywarden, Starweaver and Moonshade Coven.",
+        "Eleven new legendary effects, from shock waves on every fourth hit to a second chance after a deadly blow.",
+        "Your own room at the Lantern Inn: portraits of defeated bosses, your fish in a tank, a showcase for your best finds, rugs to unlock and a guest book. Party members can visit you.",
+        "Festivals in Lantern Cross: Winterfest (December 1 to January 6), Halloween (October 24 to November 2) and the Midsummer Festival (June 20 to July 5), each with its own decorations and one gift per hero and year.",
+        "Fixed: leaving to the menu right after a run could leave the game paused.",
+        "Fixed: some figures could move unevenly after others had disappeared."
+      ],
+      "title_de": "Sterne und Feste",
+      "changes_de": [
+        "Multiplayer braucht auf beiden Rechnern Version 0.24.0 und spielt nicht mehr mit 0.23.x zusammen. Bitte aktualisiert beide Spieler.",
+        "Boss-Intros: Trifft ein Held zum ersten Mal auf einen Boss, zeigt die Kamera ihn mit Namen und Titel. Danach erscheint nur noch eine kurze Namenskarte. In der Gruppe sehen es alle, man kann es überspringen und in den Einstellungen abschalten.",
+        "Sternenschmiede: Borin zerlegt alte Ausrüstung zu Sternenstaub und fertigt daraus Set-Teile und legendäre Stücke deiner Wahl. Mythische Stücke findet man weiterhin nur.",
+        "Fünf neue Klassen-Sets mit je vier Teilen: Kriegsbringer, Nachttänzer, Himmelswacht, Sternenweber und Mondschatten-Zirkel.",
+        "Elf neue legendäre Effekte, von Schockwellen bei jedem vierten Treffer bis zur zweiten Chance nach einem tödlichen Schlag.",
+        "Dein eigenes Zimmer im Laternen-Gasthaus: Porträts besiegter Bosse, deine Fische im Aquarium, eine Vitrine für deine besten Funde, Teppiche zum Freischalten und ein Gästebuch. Mitglieder deiner Gruppe können dich besuchen.",
+        "Feste in Lantern Cross: Winterfest (1. Dezember bis 6. Januar), Halloween (24. Oktober bis 2. November) und Sommerfest (20. Juni bis 5. Juli), jedes mit eigenem Schmuck und einem Geschenk pro Held und Jahr.",
+        "Behoben: Wer direkt nach einem Lauf ins Menü ging, konnte in einem pausierten Spiel landen.",
+        "Behoben: Figuren konnten sich ungleichmäßig bewegen, nachdem andere verschwunden waren."
+      ]
+    },
+    {
       "version": "0.23.5",
       "date": "2026-12-18",
       "title": "Clear Skies",
