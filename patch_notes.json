@@ -2,6 +2,30 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.0",
+      "date": "2026-12-27",
+      "title": "New Faces, New Halls",
+      "changes": [
+        "Multiplayer needs version 0.25.0 on both computers: it no longer plays with 0.24.0. Please update both players.",
+        "All 18 bosses are redrawn from scratch: bigger, with far more detail and their own poses for attacks and skills. Their strength and the area you can hit stay the same.",
+        "The 17 rare enemies have new artwork in the same style.",
+        "Every dungeon has its own new floors, walls and decorations.",
+        "Dungeon rooms are now arranged with care: columns, statues, lights and rubble stand where they belong instead of lying around at random.",
+        "All 403 item icons are redrawn with twice the resolution.",
+        "Weapons in your hero's hand now look like their icon, in shape and color: all 180 of them are redrawn, bows also with a drawn string."
+      ],
+      "title_de": "Neue Gesichter, neue Hallen",
+      "changes_de": [
+        "Multiplayer braucht auf beiden Rechnern Version 0.25.0 und spielt nicht mehr mit 0.24.0 zusammen. Bitte aktualisiert beide Spieler.",
+        "Alle 18 Bosse sind komplett neu gezeichnet: größer, viel genauer und mit eigenen Posen für Angriffe und Fähigkeiten. Ihre Stärke und ihre Trefferfläche bleiben gleich.",
+        "Auch die 17 seltenen Gegner sind im selben Stil neu gezeichnet.",
+        "Jeder Dungeon hat eigene neue Böden, Wände und Dekorationen.",
+        "Die Räume sind jetzt durchdacht eingerichtet: Säulen, Statuen, Lichter und Geröll stehen dort, wo sie hingehören, statt zufällig herumzuliegen.",
+        "Alle 403 Item-Icons sind mit doppelter Auflösung neu gezeichnet.",
+        "Die Waffen in der Hand sehen jetzt in Form und Farbe aus wie ihr Icon: Alle 180 sind neu gezeichnet, Bögen auch mit gespannter Sehne."
+      ]
+    },
+    {
       "version": "0.24.0",
       "date": "2026-12-24",
       "title": "Stars and Festivals",
