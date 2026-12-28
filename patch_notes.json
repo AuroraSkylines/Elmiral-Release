@@ -2,6 +2,22 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.2",
+      "date": "2026-12-28",
+      "title": "Tidy Tooltips",
+      "changes": [
+        "Version 0.25.2 still plays with 0.25.0 and 0.25.1 in multiplayer, but we recommend that both players update.",
+        "Item tooltips are only as tall as their text again. With the mouse and with the gamepad they could stretch over the whole screen.",
+        "Long texts in other tooltips now wrap instead of running across the screen in one line."
+      ],
+      "title_de": "Aufgeräumte Tooltips",
+      "changes_de": [
+        "Version 0.25.2 spielt im Multiplayer weiter mit 0.25.0 und 0.25.1 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Tooltips von Gegenständen sind wieder nur so hoch wie ihr Text. Mit Maus und Controller konnten sie sich über den ganzen Bildschirm ziehen.",
+        "Lange Texte in anderen Tooltips brechen jetzt um, statt in einer Zeile quer über den Bildschirm zu laufen."
+      ]
+    },
+    {
       "version": "0.25.1",
       "date": "2026-12-28",
       "title": "Silken Paths",
