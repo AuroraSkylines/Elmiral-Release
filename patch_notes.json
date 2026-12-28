@@ -2,6 +2,24 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.1",
+      "date": "2026-12-28",
+      "title": "Silken Paths",
+      "changes": [
+        "Version 0.25.1 still plays with 0.25.0 in multiplayer, but we recommend that both players update.",
+        "The world no longer jitters around you while you walk: the ground now glides by in single screen pixels instead of jumping by whole art pixels.",
+        "Your hero, other players, monsters, townsfolk and projectiles move just as finely, also at the edge of a map.",
+        "With VSync on, the frame limit no longer works against your monitor, which could drop a frame now and then."
+      ],
+      "title_de": "Seidenweiche Wege",
+      "changes_de": [
+        "Version 0.25.1 spielt im Multiplayer weiter mit 0.25.0 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Die Welt ruckelt beim Laufen nicht mehr um dich herum: Der Boden gleitet jetzt in einzelnen Bildschirmpixeln, statt in ganzen Pixelart-Pixeln zu springen.",
+        "Dein Held, Mitspieler, Monster, Stadtbewohner und Geschosse bewegen sich genauso fein, auch am Kartenrand.",
+        "Mit VSync arbeitet das FPS-Limit nicht mehr gegen deinen Monitor, was ab und zu ein Bild verschluckt haben kann."
+      ]
+    },
+    {
       "version": "0.25.0",
       "date": "2026-12-27",
       "title": "New Faces, New Halls",
