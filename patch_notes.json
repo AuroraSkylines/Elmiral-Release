@@ -2,6 +2,34 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.3",
+      "date": "2026-12-28",
+      "title": "By Lantern Light",
+      "changes": [
+        "Version 0.25.3 still plays with 0.25.0, 0.25.1 and 0.25.2 in multiplayer, but we recommend that both players update.",
+        "The whole interface is new: dark wrought iron, thin brass and night glass, lit by swinging lanterns. It covers every window, the main menu, the hero selection and the settings.",
+        "New HUD: your portrait in a lantern, flowing bars for health and resource, a new action bar, loot cards and a medallion for every boss.",
+        "Inventory, character, talents, journal and party are now one hero book with tabs. The talents hang as lanterns along a rope, and the journal shows every dungeon with its boss.",
+        "Shops, bank, rune hall, gem cutter and star forge have their own rooms with the merchant in them. The item card shows at once what gets better or worse.",
+        "The dungeon choice shows the real boss room, the boss, the foes and your best time. In the ready check all heroes stand in front of the gate.",
+        "The loading picture and the result screen show the place you are going to or coming from.",
+        "Townsfolk now talk to you with their picture, low on the screen, and the bestiary shows each foe where it lives.",
+        "Many texts that were still English in the German game are now translated."
+      ],
+      "title_de": "Im Laternenschein",
+      "changes_de": [
+        "Version 0.25.3 spielt im Multiplayer weiter mit 0.25.0, 0.25.1 und 0.25.2 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Die ganze Oberfläche ist neu: dunkles Schmiedeeisen, dünnes Messing und Nachtglas im Licht schwingender Laternen. Das gilt für jedes Fenster, das Hauptmenü, die Heldenauswahl und die Einstellungen.",
+        "Neues HUD: dein Porträt in einer Laterne, fließende Leisten für Leben und Ressource, eine neue Aktionsleiste, Beutekarten und ein Medaillon für jeden Boss.",
+        "Inventar, Charakter, Talente, Tagebuch und Gruppe sind jetzt ein Heldenbuch mit Reitern. Die Talente hängen als Laternen an einem Seil, und das Tagebuch zeigt jeden Dungeon mit seinem Boss.",
+        "Läden, Bank, Runenhalle, Edelsteinschleiferei und Sternenschmiede haben eigene Räume, in denen der Händler steht. Die Gegenstandskarte zeigt sofort, was besser oder schlechter wird.",
+        "Die Dungeon-Auswahl zeigt den echten Bossraum, den Boss, die Feinde und deine Bestzeit. Beim Bereitmachen stehen alle Helden vor dem Tor.",
+        "Ladebild und Ergebnis zeigen den Ort, zu dem du gehst oder von dem du kommst.",
+        "Stadtbewohner sprechen jetzt mit Bild unten am Bildschirm mit dir, und das Bestiarium zeigt jeden Feind dort, wo er lebt.",
+        "Viele Texte, die im deutschen Spiel noch englisch waren, sind jetzt übersetzt."
+      ]
+    },
+    {
       "version": "0.25.2",
       "date": "2026-12-28",
       "title": "Tidy Tooltips",
