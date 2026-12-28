@@ -2,6 +2,33 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.4",
+      "date": "2026-12-28",
+      "title": "Lanterns on the Lake",
+      "banner": "lake",
+      "changes": [
+        "Version 0.25.4 still plays with 0.25.0 to 0.25.3 in multiplayer, but we recommend that both players update.",
+        "New main menu: your last hero looks out over the valley and Lantern Cross in the moonlight.",
+        "New start animation: three lanterns light up the name of the game, one after the other.",
+        "The hero selection is now a lake at night. Every hero stands in a floating lantern, and an empty slot is a dark one.",
+        "New heroes are made on the same lake, and fireflies write their name into the night.",
+        "Patch notes, credits, settings, language, deleting, restoring and backups have new windows that drop in on their chains.",
+        "New sound switches in the settings: silent in the background, footsteps and menu clicks.",
+        "With arrow keys or a gamepad the selection now always stays in the open window."
+      ],
+      "title_de": "Laternen auf dem See",
+      "changes_de": [
+        "Version 0.25.4 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.3 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Neues Hauptmenü: Dein letzter Held blickt im Mondlicht über das Tal und Lantern Cross.",
+        "Neue Start-Animation: Drei Laternen lassen den Namen des Spiels nacheinander aufleuchten.",
+        "Die Heldenauswahl ist jetzt ein See bei Nacht. Jeder Held steht in einer schwimmenden Laterne, ein freier Platz ist eine dunkle.",
+        "Auch neue Helden entstehen auf diesem See, und Glühwürmchen schreiben ihren Namen in die Nacht.",
+        "Patch Notes, Mitwirkende, Einstellungen, Sprache, Löschen, Wiederherstellen und Sicherungen haben neue Fenster, die an ihren Ketten herabfallen.",
+        "Neue Ton-Schalter in den Einstellungen: im Hintergrund stumm, Schritte und Klick-Töne im Menü.",
+        "Mit Pfeiltasten oder Controller bleibt die Auswahl jetzt immer im offenen Fenster."
+      ]
+    },
+    {
       "version": "0.25.3",
       "date": "2026-12-28",
       "title": "By Lantern Light",
@@ -67,6 +94,11 @@
       "version": "0.25.0",
       "date": "2026-12-27",
       "title": "New Faces, New Halls",
+      "banner": [
+        "ashen_bastion",
+        "glacier_crypt",
+        "eclipse_throne"
+      ],
       "changes": [
         "Multiplayer needs version 0.25.0 on both computers: it no longer plays with 0.24.0. Please update both players.",
         "All 18 bosses are redrawn from scratch: bigger, with far more detail and their own poses for attacks and skills. Their strength and the area you can hit stay the same.",
