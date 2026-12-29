@@ -2,6 +2,26 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.6",
+      "date": "2026-12-29",
+      "title": "Sounds of the Valley",
+      "changes": [
+        "Version 0.25.6 still plays with 0.25.0 to 0.25.5 in multiplayer, but we recommend that both players update.",
+        "All other sounds are new too: menus, gold and loot, merchants, fishing, magic, bosses, footsteps, the hero lake and the start animation.",
+        "Foes notice you and attack with their own voices: bone rattles, slime gurgles and armor clanks.",
+        "New background sounds for the town, the rain and every dungeon. Lava, snow and swamp have their own for the first time.",
+        "You now hear the selection move in the menus with the keyboard and the gamepad as well."
+      ],
+      "title_de": "Klänge des Tals",
+      "changes_de": [
+        "Version 0.25.6 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.5 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Auch alle übrigen Sounds sind neu: Menüs, Gold und Beute, Händler, Angeln, Magie, Bosse, Schritte, der Charakter-See und die Start-Animation.",
+        "Gegner bemerken dich und greifen mit eigenen Geräuschen an: Knochen klappern, Schleim gluckert und Rüstung scheppert.",
+        "Neue Hintergrundgeräusche für die Stadt, den Regen und jeden Dungeon. Lava, Schnee und Sumpf haben zum ersten Mal eigene.",
+        "Mit Tastatur und Gamepad hörst du jetzt auch, wie die Auswahl in den Menüs wandert."
+      ]
+    },
+    {
       "version": "0.25.5",
       "date": "2026-12-29",
       "title": "Steel and Sorcery",
