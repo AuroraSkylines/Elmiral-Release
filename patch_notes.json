@@ -2,6 +2,26 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.9",
+      "date": "2026-12-29",
+      "title": "Battle Hymns",
+      "changes": [
+        "Version 0.25.9 still plays with 0.25.0 to 0.25.8 in multiplayer, but we recommend that both players update.",
+        "Every boss now has its own music that fits it, from the stomping tubas of the Mire Ogre to the great organ of the Eclipse Queen.",
+        "At half life the music turns up with the boss: the same theme, but harder and with the full orchestra.",
+        "The small bars under your own character now have two switches in the options: show the life bar, the resource bar, or both.",
+        "The snowed-in watermill in the south-east of the town no longer flickers, and the snow lies only on its roof."
+      ],
+      "title_de": "Schlachthymnen",
+      "changes_de": [
+        "Version 0.25.9 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.8 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Jeder Boss hat jetzt seine eigene Musik, die zu ihm passt, von den stampfenden Tuben des Moor-Ogers bis zur großen Orgel der Finsterniskönigin.",
+        "Bei halbem Leben dreht die Musik mit dem Boss auf: dasselbe Thema, aber härter und mit vollem Orchester.",
+        "Die kleinen Leisten unter deiner Figur haben in den Optionen jetzt zwei Schalter: nur Leben, nur Ressource oder beides.",
+        "Die verschneite Wassermühle im Südosten der Stadt flackert nicht mehr, und der Schnee liegt nur noch auf ihrem Dach."
+      ]
+    },
+    {
       "version": "0.25.8",
       "date": "2026-12-29",
       "title": "Smooth Start",
