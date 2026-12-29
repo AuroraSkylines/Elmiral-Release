@@ -2,6 +2,24 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.8",
+      "date": "2026-12-29",
+      "title": "Smooth Start",
+      "changes": [
+        "Version 0.25.8 still plays with 0.25.0 to 0.25.7 in multiplayer, but we recommend that both players update.",
+        "The game now starts smoothly: the window opens at its full size right away and shows the dark lantern hall instead of a black screen.",
+        "The start animation runs at the full frame rate of your monitor, no longer at 60 frames.",
+        "No more hitches when the start animation turns into the main menu and when the patch notes drop in."
+      ],
+      "title_de": "Sanfter Start",
+      "changes_de": [
+        "Version 0.25.8 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.7 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Das Spiel startet jetzt flüssig: Das Fenster öffnet sich sofort in voller Größe und zeigt die dunkle Laternenhalle statt eines schwarzen Bildes.",
+        "Die Start-Animation läuft mit der vollen Bildrate deines Monitors, nicht mehr nur mit 60 Bildern.",
+        "Keine Hänger mehr, wenn die Start-Animation ins Hauptmenü übergeht und wenn die Patch Notes herunterkommen."
+      ]
+    },
+    {
       "version": "0.25.7",
       "date": "2026-12-29",
       "title": "Quiet Evening",
