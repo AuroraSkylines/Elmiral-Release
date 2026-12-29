@@ -2,6 +2,44 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.26.0",
+      "date": "2026-12-29",
+      "title": "New Paths",
+      "changes": [
+        "This version does not play together with 0.25.x. Both players need 0.26.0.",
+        "Every world now has its own kind of dungeon: a long way through narrow tunnels in Emberfall, few wide caves in Frostmere and a maze with shortcuts in Gloamreach.",
+        "Six bosses got new attacks and a harder second half. Rockjaw, for one, now burrows and bursts out under your feet.",
+        "Every boss has its own legendary and mythic treasures, which drop there far more often on Nightmare. The portal shows them on the boss card.",
+        "80 new talents: you now have a real choice at levels 15, 20, 25 and 30 as well.",
+        "In co-op, the higher hero is matched to the level of the lower one and still finds gear for their own level.",
+        "In the Shifting Depths, every guardian you beat opens a new start just below it.",
+        "From level 30 you can pick up to four mutators for more reward.",
+        "Gems, star dust, fish and other materials have their own pouch and take no bag slot any more.",
+        "Achievements now pay rewards: gold, gems, star dust, weapon looks and two rugs for your room. Those you already have are paid too.",
+        "Health potions now restore a share of your life, so they stay useful at high levels.",
+        "Put gear on your wish list, and the portal shows which boss drops it. Loot on the ground has a new look.",
+        "Your controller now vibrates on hits, dashes and legendary finds. You can set the strength in the options.",
+        "The download is about 18 MB smaller."
+      ],
+      "title_de": "Neue Wege",
+      "changes_de": [
+        "Diese Version spielt nicht mit 0.25.x zusammen. Beide Spieler brauchen 0.26.0.",
+        "Jede Welt hat jetzt ihre eigene Art Dungeon: ein langer Weg durch enge Gänge in Emberfall, wenige weite Höhlen in Frostmere und ein Irrgarten mit Abkürzungen in Gloamreach.",
+        "Sechs Bosse haben neue Angriffe und eine härtere zweite Hälfte. Rockjaw zum Beispiel gräbt sich ein und bricht unter deinen Füßen hervor.",
+        "Jeder Boss hat eigene legendäre und mythische Schätze, die dort auf Albtraum viel öfter fallen. Das Portal zeigt sie auf der Bosskarte.",
+        "80 neue Talente: Auch auf Stufe 15, 20, 25 und 30 hast du jetzt eine echte Wahl.",
+        "Im Koop wird der höhere Held an die Stufe des niedrigeren angeglichen und findet trotzdem Ausrüstung für seine eigene Stufe.",
+        "In den Wandelnden Tiefen öffnet jeder besiegte Wächter einen neuen Start direkt unter ihm.",
+        "Ab Stufe 30 kannst du bis zu vier Mutatoren wählen, für mehr Belohnung.",
+        "Edelsteine, Sternenstaub, Fische und andere Materialien haben einen eigenen Beutel und brauchen keinen Taschenplatz mehr.",
+        "Erfolge bringen jetzt Belohnungen: Gold, Edelsteine, Sternenstaub, Waffen-Aussehen und zwei Teppiche für dein Zimmer. Auch die, die du schon hast.",
+        "Heiltränke stellen jetzt einen Anteil deines Lebens wieder her und bleiben so auch auf hohen Stufen nützlich.",
+        "Setz Ausrüstung auf deine Wunschliste, und das Portal zeigt, welcher Boss sie fallen lässt. Beute am Boden sieht neu aus.",
+        "Dein Controller vibriert jetzt bei Treffern, beim Dash und bei legendären Funden. Die Stärke stellst du in den Optionen ein.",
+        "Der Download ist rund 18 MB kleiner."
+      ]
+    },
+    {
       "version": "0.25.9",
       "date": "2026-12-29",
       "title": "Battle Hymns",
