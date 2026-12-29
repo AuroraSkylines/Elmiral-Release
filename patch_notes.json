@@ -2,6 +2,26 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.5",
+      "date": "2026-12-29",
+      "title": "Steel and Sorcery",
+      "changes": [
+        "Version 0.25.5 still plays with 0.25.0 to 0.25.4 in multiplayer, but we recommend that both players update.",
+        "New combat sounds: each of the 20 specializations now has its own sounds for both skills, from the wind-up to the hit. A katana sounds like a katana and a fireball like fire.",
+        "Critical hits sound different for every kind of weapon.",
+        "Foes sound like what they are made of: bone, slime, armor, stone, crystal, wood, flesh or spirit. Each kind also has its own death sound.",
+        "Heavy blows, blocked hits and the last hit on a foe have their own sounds."
+      ],
+      "title_de": "Stahl und Zauberei",
+      "changes_de": [
+        "Version 0.25.5 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.4 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Neue Kampf-Sounds: Jede der 20 Spezialisierungen hat jetzt für beide Fähigkeiten eigene Klänge, vom Ausholen bis zum Treffer. Ein Katana klingt nach Katana und ein Feuerball nach Feuer.",
+        "Kritische Treffer klingen je nach Waffenart anders.",
+        "Gegner klingen nach dem, woraus sie bestehen: Knochen, Schleim, Rüstung, Stein, Kristall, Holz, Fleisch oder Geist. Jede Art hat auch einen eigenen Todes-Sound.",
+        "Schwere Schläge, geblockte Treffer und der letzte Treffer an einem Gegner haben eigene Klänge."
+      ]
+    },
+    {
       "version": "0.25.4",
       "date": "2026-12-28",
       "title": "Lanterns on the Lake",
