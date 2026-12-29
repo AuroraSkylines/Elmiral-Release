@@ -2,6 +2,26 @@
   "_doc": "Patch notes (main menu > Patch Notes; shown once after each update, scripts/ui/patch_notes_window.gd). Newest first. version = project.godot config/version of that release, date = release day (YYYY-MM-DD), changes = short plain sentences. Add the new entry with every release (RELEASE.md).",
   "entries": [
     {
+      "version": "0.25.7",
+      "date": "2026-12-29",
+      "title": "Quiet Evening",
+      "changes": [
+        "Version 0.25.7 still plays with 0.25.0 to 0.25.6 in multiplayer, but we recommend that both players update.",
+        "Moving through the menus with the D-pad, the stick or the arrow keys is now clearly heard. It was far too quiet before.",
+        "The start animation waits until the game has loaded. Its picture and its sound now begin together.",
+        "A button you press while the game is still loading no longer skips the start animation.",
+        "No more flies and insects buzzing in your ear in the town and in the main menu."
+      ],
+      "title_de": "Ruhiger Abend",
+      "changes_de": [
+        "Version 0.25.7 spielt im Multiplayer weiter mit 0.25.0 bis 0.25.6 zusammen, wir empfehlen aber, dass beide Spieler aktualisieren.",
+        "Wenn du dich mit Steuerkreuz, Stick oder Pfeiltasten durch die Menüs bewegst, hörst du das jetzt deutlich. Vorher war der Ton viel zu leise.",
+        "Die Start-Animation wartet, bis das Spiel geladen ist. Bild und Ton beginnen jetzt zusammen.",
+        "Eine Taste, die du noch beim Laden drückst, überspringt die Start-Animation nicht mehr.",
+        "In der Stadt und im Hauptmenü summen dir keine Fliegen und Insekten mehr im Ohr."
+      ]
+    },
+    {
       "version": "0.25.6",
       "date": "2026-12-29",
       "title": "Sounds of the Valley",
